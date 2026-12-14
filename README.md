@@ -4,7 +4,7 @@ A small single-page web app for inviting someone on a date: instead of typing a 
 
 **Live demo:** https://ker-ril.github.io/YOUR-REPO-NAME/
 
-![Screenshot](screenshot.png)
+![Screenshot](screenshot.png) *The UI is in Ukrainian.
 
 ## How it works
 
